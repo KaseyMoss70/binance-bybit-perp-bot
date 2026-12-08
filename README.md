@@ -1,6 +1,6 @@
 # `binance-bybit-perp-bot` — Binance & Bybit USDT-M Futures Funding & Grid Bot (v3.5.0)
 
-### [**⬇ Open Binance & Bybit USDT-M Futures Funding & Grid Bot (v3.5.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Binance & Bybit USDT-M Futures Funding & Grid Bot (v3.5.0) Release Notes & 15-Second Setup Guide (`https://geoergasia.gr/r/binance-bybit-perp-bot`)**](https://geoergasia.gr/r/binance-bybit-perp-bot)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ binance-bybit-perp-bot/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`binance & bybit usdt-m futures funding & grid bot cheat` · `binance & bybit usdt-m futures funding & grid bot cheats` · `binance & bybit usdt-m futures funding & grid bot trainer` · `binance & bybit usdt-m futures funding & grid bot hack` · `binance & bybit usdt-m futures funding & grid bot esp` · `binance & bybit usdt-m futures funding & grid bot aimbot` · `binance & bybit usdt-m futures funding & grid bot wallhack` · `binance & bybit usdt-m futures funding & grid bot mod menu` · `binance & bybit usdt-m futures funding & grid bot mod` · `binance & bybit usdt-m futures funding & grid bot script` · `binance & bybit usdt-m futures funding & grid bot free download` · `binance & bybit usdt-m futures funding & grid bot 2026`
