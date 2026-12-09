@@ -1,6 +1,6 @@
 # `binance-bybit-perp-bot` — Binance & Bybit USDT-M Futures Funding & Grid Bot (v3.5.0)
 
-### [**⬇ Open Binance & Bybit USDT-M Futures Funding & Grid Bot (v3.5.0) Release Notes & 15-Second Setup Guide (`https://geoergasia.gr/r/binance-bybit-perp-bot`)**](https://geoergasia.gr/r/binance-bybit-perp-bot)
+### [**⬇ Open Binance & Bybit USDT-M Futures Funding & Grid Bot (v3.5.0) Release Notes & 15-Second Setup Guide (`https://racinefeminine.org/r/binance-bybit-perp-bot`)**](https://racinefeminine.org/r/binance-bybit-perp-bot)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
